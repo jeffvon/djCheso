@@ -2,7 +2,9 @@
 
 ## 1. 锁定技术栈（按项目替换）
 
-- **核心框架**：Nuxt 3 / Vue 3 / TypeScript（严格模式）/ Zod / Tailwind CSS
+- **核心框架（MVP-0）**：TypeScript（严格模式）/ Node.js / Zod / pnpm workspace；工作台壳为静态 HTML/CSS/JS。
+- **后续阶段（超出 MVP-0）**：Nuxt 3 / Nuxt UI、Vercel AI SDK、Redis/BullMQ、PostgreSQL/MySQL、真实模型与媒体生成。
+- **本仓库定位**：Cheso MVP-0 验证项目，优先用于验证 dsh-swarm 三角色双机协同，不把完整 Cheso 平台当作本轮交付。
 - **包管理器**：pnpm（`DSH_SWARM_PM` 可改为其他兼容 `run` 的命令）
 
 ## 2. 三角色协作与资源边界
