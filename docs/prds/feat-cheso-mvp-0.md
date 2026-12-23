@@ -1,7 +1,7 @@
 # PRD：Cheso MVP-0 协同切片
 
 - **需求 ID**：`feat-cheso-mvp-0`
-- **关联文档**：`docs/specs/cheso-mvp-0.md`
+- **关联文档**：`docs/specs/feat-cheso-mvp-0.md`
 - **原始业务参考**：`docs/prds/cheso-full-prd.md`
 
 ## 1. 业务目标与范围边界
