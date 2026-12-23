@@ -4,7 +4,7 @@
   "role": "LEAD_DEV",
   "priority": 1,
   "title": "实现 Cheso MVP-0 基础契约与 Mock 任务引擎",
-  "status": "IN_PROGRESS",
+  "status": "BLOCKED",
   "risk_level": "LOW",
   "locked_paths": [
     "package.json",
@@ -16,14 +16,15 @@
   "depends_on": [],
   "owner": "mac-01",
   "claim_token": 1,
-  "retry_count": 0,
-  "last_error": null,
-  "heartbeat_at": 1798007087873,
-  "lease_expires_at": 1798007987873,
+  "retry_count": 1,
+  "last_error": "编码过程中触发实时越界拦截: 修改了未授权路径 .pnpm-lock.yaml.33933.0.tmp（允许范围: [\"package.json\",\"pnpm-lock.yaml\",\"tsconfig.base.json\",\"packages/contracts/**\",\"apps/server/**\"]）",
+  "heartbeat_at": null,
+  "lease_expires_at": null,
   "claimed_at": 1798007087873,
   "last_heartbeat_at": 1798007087873,
   "claimer_role": "LEAD_DEV",
-  "updated_at": 1798007101723,
+  "updated_at": 1798007278544,
   "branch": "auto/feat-cheso-mvp-0-t1-t1",
-  "worker_started_at": 1798007097391
+  "worker_started_at": 1798007097391,
+  "blocked_reason": "LIVE_GUARD_VIOLATION"
 }
