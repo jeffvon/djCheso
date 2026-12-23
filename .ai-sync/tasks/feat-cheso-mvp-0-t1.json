@@ -4,7 +4,7 @@
   "role": "LEAD_DEV",
   "priority": 1,
   "title": "实现 Cheso MVP-0 基础契约与 Mock 任务引擎",
-  "status": "WAITING_MERGE",
+  "status": "DONE",
   "risk_level": "LOW",
   "locked_paths": [
     "package.json",
@@ -23,7 +23,7 @@
   "claimed_at": 1798007528079,
   "last_heartbeat_at": 1798007852189,
   "claimer_role": "LEAD_DEV",
-  "updated_at": 1798008050796,
+  "updated_at": 1798008103314,
   "branch": "auto/feat-cheso-mvp-0-t1-t1",
   "worker_started_at": 1798007538156,
   "verifying_started_at": 1798007980048,
@@ -32,5 +32,8 @@
   "blocked_reason": null,
   "worker_finished_at": 1798008005868,
   "pr_url": "https://github.com/jeffvon/djCheso/pull/1",
-  "auto_merge_requested_at": 1798008045243
+  "auto_merge_requested_at": 1798008045243,
+  "merged_at": 1798008044000,
+  "merge_url": "https://github.com/jeffvon/djCheso/pull/1",
+  "merged_by": "mac-01"
 }
