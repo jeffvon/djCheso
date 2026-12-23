@@ -1,0 +1,21 @@
+{
+  "id": "t1",
+  "req_id": "feat-cheso-mvp-0",
+  "role": "LEAD_DEV",
+  "priority": 1,
+  "title": "实现 Cheso MVP-0 基础契约与 Mock 任务引擎",
+  "status": "TODO",
+  "risk_level": "LOW",
+  "locked_paths": [
+    "package.json",
+    "pnpm-lock.yaml",
+    "tsconfig.base.json",
+    "packages/contracts/**",
+    "apps/server/**"
+  ],
+  "depends_on": [],
+  "owner": null,
+  "claim_token": 0,
+  "retry_count": 0,
+  "last_error": null
+}

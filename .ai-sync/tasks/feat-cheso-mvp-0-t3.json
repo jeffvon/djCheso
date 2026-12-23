@@ -1,0 +1,15 @@
+{
+  "id": "t3",
+  "req_id": "feat-cheso-mvp-0",
+  "role": "SUPPORT_DEV",
+  "priority": 3,
+  "title": "创建三栏式 MVP 工作台静态壳",
+  "status": "TODO",
+  "risk_level": "LOW",
+  "locked_paths": ["apps/workbench/**"],
+  "depends_on": ["t1"],
+  "owner": null,
+  "claim_token": 0,
+  "retry_count": 0,
+  "last_error": null
+}

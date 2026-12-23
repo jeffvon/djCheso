@@ -1,0 +1,15 @@
+{
+  "id": "t2",
+  "req_id": "feat-cheso-mvp-0",
+  "role": "SUPPORT_DEV",
+  "priority": 2,
+  "title": "创建 8 个 Cheso 工具静态清单",
+  "status": "TODO",
+  "risk_level": "LOW",
+  "locked_paths": ["apps/plugin/**"],
+  "depends_on": ["t1"],
+  "owner": null,
+  "claim_token": 0,
+  "retry_count": 0,
+  "last_error": null
+}
