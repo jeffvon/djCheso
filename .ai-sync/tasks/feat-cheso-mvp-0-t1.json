@@ -18,12 +18,12 @@
   "claim_token": 1,
   "retry_count": 0,
   "last_error": null,
-  "heartbeat_at": 1798007528079,
-  "lease_expires_at": 1798008428079,
+  "heartbeat_at": 1798007852189,
+  "lease_expires_at": 1798008752189,
   "claimed_at": 1798007528079,
-  "last_heartbeat_at": 1798007528079,
+  "last_heartbeat_at": 1798007852189,
   "claimer_role": "LEAD_DEV",
-  "updated_at": 1798007546296,
+  "updated_at": 1798007860508,
   "branch": "auto/feat-cheso-mvp-0-t1-t1",
   "worker_started_at": 1798007538156
 }
