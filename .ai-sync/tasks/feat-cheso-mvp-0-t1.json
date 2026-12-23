@@ -23,7 +23,7 @@
   "claimed_at": 1798007528079,
   "last_heartbeat_at": 1798007852189,
   "claimer_role": "LEAD_DEV",
-  "updated_at": 1798008036623,
+  "updated_at": 1798008050796,
   "branch": "auto/feat-cheso-mvp-0-t1-t1",
   "worker_started_at": 1798007538156,
   "verifying_started_at": 1798007980048,
@@ -31,5 +31,6 @@
   "commit_sha": "546c40fa13edaafce6fd2054bc32ea5f57b97cbb",
   "blocked_reason": null,
   "worker_finished_at": 1798008005868,
-  "pr_url": "https://github.com/jeffvon/djCheso/pull/1"
+  "pr_url": "https://github.com/jeffvon/djCheso/pull/1",
+  "auto_merge_requested_at": 1798008045243
 }
