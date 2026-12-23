@@ -1,0 +1,30 @@
+{
+  "name": "@cheso/server",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "typecheck": "tsc -b tsconfig.json && tsc -p tsconfig.test.json --noEmit",
+    "build": "tsc -b tsconfig.json",
+    "test": "tsc -b tsconfig.json && tsc -p tsconfig.test.json && node --test dist/test-build/test/*.test.js"
+  },
+  "dependencies": {
+    "@cheso/contracts": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3"
+  }
+}
